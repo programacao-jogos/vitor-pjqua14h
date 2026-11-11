@@ -2,6 +2,9 @@
 
 [ext_resource type="PackedScene" uid="uid://c1ao4h4gke0dl" path="res://scenes/player.tscn" id="1_0x1uh"]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_i7mhu"]
+size = Vector2(305, 197)
+
 [node name="world01" type="Node2D" unique_id=1353103668]
 
 [node name="arena_visual" type="Polygon2D" parent="." unique_id=66221875]
@@ -65,6 +68,18 @@ offset_top = 1033.0
 offset_right = 2197.0
 offset_bottom = 1056.0
 text = "CASA 8"
+
+[node name="visual" type="Polygon2D" parent="casas" unique_id=1524458653]
+position = Vector2(1398, 693)
+color = Color(0.38039216, 1, 1, 1)
+polygon = PackedVector2Array(-170.10413, -119.397064, 116.35742, -125.243225, 108.56256, -123.2945, 106.61383, 42.346527, 106.61383, 42.346527, -164.25793, 36.500366, -164.25793, 36.500366)
+uv = PackedVector2Array(-170.10413, -119.397064, 108.56256, -123.2945, 108.56256, -123.2945, 106.61383, 42.346527, 106.61383, 42.346527, -164.25793, 36.500366, -164.25793, 36.500366)
+
+[node name="house01" type="StaticBody2D" parent="casas/visual" unique_id=1999069146]
+
+[node name="collision" type="CollisionShape2D" parent="casas/visual" unique_id=1811973521]
+position = Vector2(-28.5, -49.5)
+shape = SubResource("RectangleShape2D_i7mhu")
 
 [node name="player" parent="." unique_id=640426988 instance=ExtResource("1_0x1uh")]
 position = Vector2(1400, 680)
